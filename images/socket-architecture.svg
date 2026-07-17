@@ -1,0 +1,42 @@
+<svg viewBox="0 0 900 460" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="460" fill="#FFFFFF"/>
+  <text x="450" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#111827">TCP Socket Communication — Architecture</text>
+
+  <!-- BeagleBone Black (Server) -->
+  <rect x="70" y="160" width="240" height="140" rx="10" fill="#0E7C86"/>
+  <text x="190" y="200" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">BeagleBone Black</text>
+  <text x="190" y="225" text-anchor="middle" font-size="13" fill="#E0F2F1">Server (C)</text>
+  <text x="190" y="248" text-anchor="middle" font-size="11" fill="#E0F2F1">socket() / bind()</text>
+  <text x="190" y="266" text-anchor="middle" font-size="11" fill="#E0F2F1">listen() / accept()</text>
+  <text x="190" y="284" text-anchor="middle" font-size="11" fill="#E0F2F1">recv() / send()</text>
+
+  <!-- Network / TCP-IP -->
+  <rect x="380" y="190" width="140" height="80" rx="10" fill="#F3F4F6" stroke="#374151" stroke-width="1.5"/>
+  <text x="450" y="220" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">TCP / IP</text>
+  <text x="450" y="238" text-anchor="middle" font-size="11" fill="#6B7280">Network</text>
+  <text x="450" y="255" text-anchor="middle" font-size="10" fill="#9CA3AF">Port 5000</text>
+
+  <!-- PC (Client) -->
+  <rect x="590" y="160" width="240" height="140" rx="10" fill="#1D4ED8"/>
+  <text x="710" y="200" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">PC / Laptop</text>
+  <text x="710" y="225" text-anchor="middle" font-size="13" fill="#DBEAFE">Client (Java)</text>
+  <text x="710" y="248" text-anchor="middle" font-size="11" fill="#DBEAFE">new Socket(ip, port)</text>
+  <text x="710" y="266" text-anchor="middle" font-size="11" fill="#DBEAFE">InputStream / OutputStream</text>
+  <text x="710" y="284" text-anchor="middle" font-size="11" fill="#DBEAFE">readLine() / println()</text>
+
+  <!-- Connections -->
+  <line x1="310" y1="230" x2="380" y2="230" stroke="#111827" stroke-width="2"/>
+  <polygon points="380,230 368,225 368,235" fill="#111827"/>
+  <line x1="520" y1="230" x2="590" y2="230" stroke="#111827" stroke-width="2"/>
+  <polygon points="590,230 578,225 578,235" fill="#111827"/>
+
+  <text x="450" y="330" text-anchor="middle" font-size="12" fill="#374151">Messages flow both ways once the connection is established —</text>
+  <text x="450" y="350" text-anchor="middle" font-size="12" fill="#374151">this is the same architecture used for the original ECIL SDR audio link,</text>
+  <text x="450" y="370" text-anchor="middle" font-size="12" fill="#374151">just carrying text messages here instead of audio data.</text>
+
+  <!-- Legend -->
+  <g font-size="12" fill="#374151">
+    <line x1="330" y1="410" x2="360" y2="410" stroke="#111827" stroke-width="2"/>
+    <text x="368" y="414">TCP/IP data exchange</text>
+  </g>
+</svg>
